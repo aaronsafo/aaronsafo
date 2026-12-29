@@ -27,4 +27,4 @@ I'm open to Finance BI and FP&A analytics roles in London or remote.
 
 I also take on contract work through **Safo & Co**, my analytics consultancy: Power BI dashboards, budget vs actuals and FX reporting, and automating month-end packs.
 
-You can reach me on [LinkedIn](https://www.linkedin.com/in/aaron-safo-429649162/) or at [YOUR EMAIL].
+You can reach me on [LinkedIn](https://www.linkedin.com/in/aaron-safo-429649162/) or at aaronsafo100@gmail.com
